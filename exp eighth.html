@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 8</title>
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Flexbox container for 3 cards */
+        section {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            gap: 12px;
+            flex-wrap: nowrap;
+            border: 2px solid #111;
+            background-color: #fff;
+            padding: 18px;
+            box-sizing: border-box;
+        }
+
+        /* Individual student card */
+        section > section {
+            display: block;
+            flex: 1 1 0;
+            min-width: 0;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            padding: 16px 10px;
+        }
+
+        /* Blue circle initials */
+        .avatar {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            line-height: 50px;
+            border-radius: 50%;
+            background-color: #0d6efd;
+            color: #fff;
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-weight: bold;
+            font-size: 14px;
+            color: #111;
+            margin: 0 0 4px 0;
+        }
+
+        .info {
+            font-size: 11px;
+            color: #666;
+            margin: 2px 0;
+        }
+
+        @media print {
+            @page {
+                size: A4 landscape;
+                margin: 10mm;
+            }
+
+            body {
+                background-color: #fff;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            section {
+                padding: 12px;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+        <section>
+            <span class="avatar">JK</span>
+            <p class="name">Jeet Kumar</p>
+            <p class="info">B.Tech - CSE</p>
+            <p class="info">Roll No: 21CS1007</p>
+            <p class="info">1st Year</p>
+        </section>
+
+        <section>
+            <span class="avatar">AR</span>
+            <p class="name">Asha Rani</p>
+            <p class="info">B.Tech - IT</p>
+            <p class="info">Roll No: 21IT1012</p>
+            <p class="info">1st Year</p>
+        </section>
+
+        <section>
+            <span class="avatar">RK</span>
+            <p class="name">Rohit Kumar</p>
+            <p class="info">B.Tech - ECE</p>
+            <p class="info">Roll No: 21EC1009</p>
+            <p class="info">1st Year</p>
+        </section>
+    </section>
+    <br><br>
+    <footer>
+          From : Sharad singh || 2026B15310424 || CSE AIML 5
+    </footer>
+
+</body>
+</html>
