@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Navbar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", serif;
+            background-color: #ffffff;
+            color: #111111;
+        }
+
+        section {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1f1f1f;
+            color: #ffffff;
+            padding: 0.75rem 2vw;
+            gap: 1rem;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .menu a {
+            color: #f1f1f1;
+            text-decoration: none;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .actions {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 1rem;
+            white-space: nowrap;
+        }
+
+        .actions a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .hero {
+            display: block;
+            background-color: #ffffff;
+            color: #111111;
+            padding: 0.65rem 0.6rem;
+        }
+
+        h1 {
+            margin: 0 0 0.2rem 0;
+            font-size: 1.15rem;
+        }
+
+        p {
+            margin: 0;
+            font-size: 0.85rem;
+            color: #222222;
+        }
+
+        /* Screen-only mobile breakpoint */
+        @media screen and (max-width: 768px) {
+            section {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 0.75rem 1rem;
+            }
+
+            .menu, .actions {
+                flex-wrap: wrap;
+                gap: 0.75rem;
+            }
+        }
+
+        /* Force single-line navbar on print */
+        @media print {
+            @page {
+                size: A4 landscape;
+                margin: 8mm;
+            }
+
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            section {
+                flex-direction: row !important;
+                flex-wrap: nowrap !important;
+                justify-content: space-between !important;
+                align-items: center !important;
+                padding: 8px 12px !important;
+                gap: 8px !important;
+            }
+
+            .logo {
+                font-size: 13px !important;
+            }
+
+            .menu {
+                flex-wrap: nowrap !important;
+                gap: 10px !important;
+            }
+
+            .menu a, .actions a {
+                font-size: 10px !important;
+            }
+
+            .actions {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+
+            .hero {
+                display: block !important;
+                padding: 8px 6px !important;
+            }
+
+            h1 {
+                font-size: 14px !important;
+            }
+
+            p {
+                font-size: 11px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+        <a href="#" class="logo">ShopEase</a>
+
+        <section class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </section>
+
+        <section class="actions">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </section>
+    </section>
+
+    <section class="hero">
+        <h1>Welcome to ShopEase!</h1>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </section>
+    <br><br>
+    <footer>
+        From : Sharad singh || 2026B15310424 || CSE AIML 5
+    </footer>
+
+</body>
+</html>
